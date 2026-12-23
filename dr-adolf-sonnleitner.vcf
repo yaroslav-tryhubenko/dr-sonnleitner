@@ -1,0 +1,10 @@
+BEGIN:VCARD
+VERSION:3.0
+N:Sonnleitner;Adolf;;Dr.;MBA
+FN:Dr. Adolf Sonnleitner
+TITLE:Arzt für Allgemeinmedizin
+TEL;TYPE=CELL:+4367764260171
+EMAIL:ordination@dr-sonnleitner.at
+ADR;TYPE=WORK:;;Reischekstraße 39;Linz;;4020;Österreich
+URL:https://www.dr-sonnleitner.at/
+END:VCARD
